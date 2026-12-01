@@ -1,0 +1,27 @@
+LAIVANUPOTUS
+
+TAVOITE
+Upota tietokoneen kaikki laivat ennen kuin se upottaa sinun laivasi.
+
+PELIN KULKU
+Laivat sijoitetaan laudoille satunnaisesti. Pelaaja aloittaa, ja sen jälkeen
+pelaaja ja tietokone ampuvat vuorotellen. Se voittaa, joka upottaa toisen
+kaikki laivat ensin.
+
+LAIVAT
+  1 lentotukialus  (5 ruutua)
+  1 taistelulaiva  (4 ruutua)
+  2 risteilijää    (3 ruutua)
+  1 hävittäjä      (2 ruutua)
+  1 sukellusvene   (1 ruutu)
+
+AMPUMINEN
+Anna ruutu kirjaimen ja numeron yhdistelmänä, esimerkiksi B5.
+Kirjain on sarake ja numero on rivi.
+
+MERKIT
+  ~  tuntematon ruutu
+  O  huti
+  X  osuma
+  #  oma laivasi
+
