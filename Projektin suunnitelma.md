@@ -111,8 +111,9 @@ Ohjelmiston rakenne koostuu neljästä eri moduulista sekä kolmesta tiedostosta
 
 
 
-1. Suunnitelma
-2. Asetus- ja ohjetiedostot
+1\. Suunnitelma
+
+2\. Asetus- ja ohjetiedostot
 
 3\. Muusta koodista riippumattoman koodin kirjoitus
 
