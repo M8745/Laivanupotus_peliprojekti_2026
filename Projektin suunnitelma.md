@@ -10,7 +10,7 @@ Pelissä pelaaja ja tietokonevastustaja ampuvat toistensa lautoja vuoroittain, j
 
 
 
-#### **Tavoitteet:**
+### **Tavoitteet:**
 
 
 
