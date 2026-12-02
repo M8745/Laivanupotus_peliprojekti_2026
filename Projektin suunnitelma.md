@@ -1,4 +1,4 @@
-### **Laivanupotus peliprojektin suunnitelma**
+## **Laivanupotus peliprojektin suunnitelma**
 
 
 
