@@ -17,7 +17,7 @@ LAIVAT
 
 AMPUMINEN
 Anna ruutu kirjaimen ja numeron yhdistelmänä, esimerkiksi B5.
-Kirjain on sarake ja numero on rivi.
+Kirjain on rivi ja numero on sarake.
 
 MERKIT
   ~  tuntematon ruutu
@@ -25,3 +25,4 @@ MERKIT
   X  osuma
   #  oma laivasi
 
+Onnea peliin!
