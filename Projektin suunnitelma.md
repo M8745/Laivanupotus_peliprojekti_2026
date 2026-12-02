@@ -24,7 +24,7 @@ Pelissä pelaaja ja tietokonevastustaja ampuvat toistensa lautoja vuoroittain, j
 
 
 
-#### **Peliin suunnitellut toiminnot:**
+### **Peliin suunnitellut toiminnot:**
 
 
 
@@ -40,7 +40,7 @@ Pelissä pelaaja ja tietokonevastustaja ampuvat toistensa lautoja vuoroittain, j
 
 
 
-#### **Rakenne:** 
+### **Rakenne:** 
 
 
 
@@ -48,7 +48,7 @@ Ohjelmiston rakenne koostuu neljästä eri moduulista sekä kolmesta tiedostosta
 
 
 
-##### **Moduulit:**
+#### **Moduulit:**
 
 
 
@@ -81,7 +81,7 @@ Ohjelmiston rakenne koostuu neljästä eri moduulista sekä kolmesta tiedostosta
 
 
 
-##### **Tiedostot:**
+#### **Tiedostot:**
 
 
 
@@ -107,7 +107,7 @@ Ohjelmiston rakenne koostuu neljästä eri moduulista sekä kolmesta tiedostosta
 
 
 
-#### **Työjärjestys:**
+### **Työjärjestys:**
 
 
 
