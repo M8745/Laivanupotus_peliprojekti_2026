@@ -18,24 +18,24 @@ class Lauta:
             self.ruudut.append(rivi)
 
 
-    def piirra(self):
-        lauta_piirrettyna = "  "
+    def nayta_lauta(self):
+        lauta = "   "
 
         for x in range(self.koko):
-            lauta_piirrettyna += str(x + 1) + " " * (3 - len(str(x + 1)))
-        lauta_piirrettyna += "\n"
+            lauta += self.aakkoset[x].ljust(3)
+        lauta += "\n"
 
         for y in range(self.koko):
-            lauta_piirrettyna += self.aakkoset[y] + " "
+            lauta += str(y + 1).ljust(3)
             for ruutu in self.ruudut[y]:
                 if ruutu in ["~", "O", "X"]:
                     merkki = ruutu
                 else:
                     merkki = "#"
-                lauta_piirrettyna += merkki + "  "
-            lauta_piirrettyna += "\n"
+                lauta += merkki + "  "
+            lauta += "\n"
             
-        return lauta_piirrettyna
+        return lauta
 
     def onko_ruutu_vapaa(self, x: int, y: int):
         if x < 0 or y < 0 or x >= self.koko or y >= self.koko:
@@ -148,15 +148,15 @@ if __name__ == "__main__":
 
     laivat = [{"nimi": "Lentotukialus", "pituus": 5, "maara": 1}, {"nimi": "Taistelulaiva", "pituus": 4, "maara": 1}, {"nimi": "Risteilijä", "pituus": 3, "maara": 2}, {"nimi": "Hävittäjä", "pituus": 2, "maara": 1}, {"nimi": "Sukellusvene", "pituus": 1, "maara": 1}]
 
-    lauta = Lauta(10)
+    lauta = Lauta(15)
 
     for laiva in laivat:
         lauta.laivan_lisays(laivat)
 
-    print(lauta.piirra())
+    print(lauta.nayta_lauta())
     print(lauta.ampuminen(0, 5)) 
     print(lauta.ampuminen(2, 2))   
     print(lauta.ampuminen(1, 0))   
     print(lauta.onko_laivat_upotettu())   
-    print(lauta.piirra())
+    print(lauta.nayta_lauta())
 
