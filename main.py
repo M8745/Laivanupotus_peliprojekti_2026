@@ -1,5 +1,5 @@
 from tiedostot import lataa_ohjeet, lataa_tulokset
-
+from peli import Peli
 
 def nayta_tulokset():
     tulokset = lataa_tulokset()
@@ -11,17 +11,21 @@ def nayta_tulokset():
 
 
 def main():
+    peli = Peli()
+
     while True:
         print("\n=== LAIVANUPOTUS ===")
         print("1. Pelaa")
         print("2. Ohjeet")
         print("3. Tulokset")
         print("4. Lopeta")
-        valinta = input("Valinta: ").strip()
+        valinta = input("Valinta: ").strip() 
+      
 
         if valinta == "1":
             nimi = input("Anna nimesi: ").strip()
-            print(f"Hei {nimi}! Peli ei ole vielä valmis.")
+            print(f"Hei {nimi}! Laivanupotus alkaa.")
+            peli.pelin_pelaaminen((nimi))
         elif valinta == "2":
             print(lataa_ohjeet())
         elif valinta == "3":

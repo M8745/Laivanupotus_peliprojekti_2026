@@ -132,14 +132,14 @@ class Lauta:
 
         if ruutu == "~":
             self.ruudut[y][x] = "O"
-            tulos = "Ohi!"
+            tulos = "Ohi"
         else:
             laivan_nimi = ruutu
             self.ruudut[y][x] = "X"
             if self.onko_laiva_jaljella(laivan_nimi):
-                tulos = "Osuma!"
+                tulos = "Osuma"
             else:
-                tulos = "Upotus!"
+                tulos = "Upotus"
         
         return tulos, laivan_nimi
 
@@ -148,10 +148,9 @@ if __name__ == "__main__":
 
     laivat = [{"nimi": "Lentotukialus", "pituus": 5, "maara": 1}, {"nimi": "Taistelulaiva", "pituus": 4, "maara": 1}, {"nimi": "Risteilijä", "pituus": 3, "maara": 2}, {"nimi": "Hävittäjä", "pituus": 2, "maara": 1}, {"nimi": "Sukellusvene", "pituus": 1, "maara": 1}]
 
-    lauta = Lauta(15)
+    lauta = Lauta(10)
 
-    for laiva in laivat:
-        lauta.laivan_lisays(laivat)
+    lauta.laivan_lisays(laivat)
 
     print(lauta.nayta_lauta())
     print(lauta.ampuminen(0, 5)) 
