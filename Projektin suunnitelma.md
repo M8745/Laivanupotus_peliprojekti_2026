@@ -4,7 +4,9 @@
 
 Projektin ideana on tehdä kahden hengen ryhmätyönä laivanupotuspeli. Peli ohjelmoidaan pythonilla ja peliä pelataan komentoriviltä.
 
-Pelissä pelaaja ja tietokonevastustaja ampuvat toistensa lautoja vuoroittain, ja voittaja on se, joka upottaa ensin toisen kaikki laivat.
+Pelissä pelaajan ja tietokonevastustajan laudat arvotaan ensin satunnaisesti, jonka jälkeen pelaaja ja tietokone ampuvat toistensa lautoja vuoroittain.
+
+Voittaja on tietysti se, joka upottaa ensin toisen kaikki laivat.
 
 
 
@@ -16,7 +18,7 @@ Pelissä pelaaja ja tietokonevastustaja ampuvat toistensa lautoja vuoroittain, j
 
 * Oppia suunnittelemaan ohjelmistoja tiimiprojekteina
 * Oppia jakamaan työtehtäviä tiimin jäsenten kesken
-* Oppia ohjelmoimaan laajempia ohjelmistokokonaisuuksia tiimissä
+* Oppia ohjelmoimaan laajempia ohjelmistokokonaisuuksia tiimityönä
 * Oppia rakentamaan ohjelmistoja jakamalla ne eri moduuleihin
 * Oppia hyödyntämään ohjelmistoissa erilaisia tiedostotyyppejä
 
@@ -28,19 +30,23 @@ Pelissä pelaaja ja tietokonevastustaja ampuvat toistensa lautoja vuoroittain, j
 
 
 
-* Ohjelma piirtää pelilaudan grafiikat komentoriville
-* Asetustiedostosta voi säätää pelilaudan kokoa sekä eri laivojen määriä ja pituuksia
-* Ohjelma kysyy pelaajan nimen
-* Ohjelma asettelee pelaajan ja tietokonevastustajan laivat satunnaisesti laudalle
-* Pelaaja valitsee kordinaatit syöttämällä mihin haluaa ampua
-* Tietokonevastustaja ampuu satunnaista ruutua pelaajan laudalla
-* Ohjelma tallentaa pelin tulokset ja pelaaja voi tarkastella niitä
+
+
+* Pelaaja voi lukea pelin ohjeet.
+* Asetustiedostosta voi säätää pelilaudan kokoa sekä eri laivojen nimiä, määriä ja pituuksia.
+* Ohjelma kysyy pelaajan nimen.
+* Ohjelma piirtää pelilaudan grafiikat komentoriville.
+* Ohjelma asettelee pelaajan ja tietokonevastustajan laivat satunnaisesti laudalle.
+* Pelaaja valitsee koordinaatit syöttämällä mihin tietokonevastustajan ruutuun haluaa ampua.
+* Tietokonevastustaja ampuu satunnaista ruutua pelaajan laudalla.
+* Peli päättyy, kun pelaajan tai tietokoneen kaikki laivat ovat tuhoutuneet.
+* Ohjelma tallentaa pelin tulokset ja pelaaja voi tarkastella niitä.
 
 
 
 
 
-### **Rakenne:** 
+### **Rakenne:**
 
 
 
@@ -52,32 +58,38 @@ Ohjelmiston rakenne koostuu neljästä eri moduulista sekä kolmesta tiedostosta
 
 
 
-**lauta.py:** 
+**lauta.py:**
 
-* Luokka "lauta"
-* Pelilaudan muodostaminen ja piirtäminen
-* Laivojen sijoittaminen pelilaudalle
-
-
-
-**peli.py:** 
-
-* Pelaajan vuoro eli vastujan lautaan ampuminen
-* Tietokonevastustajan vuoro eli pelaajan lautaan ampuminen
+* Luokka "lauta".
+* Pelilaudan muodostaminen ja piirtäminen.
+* Laivojen sijoittaminen pelilaudalle satunnaisesti.
+* Ampuminen.
+* 
 
 
 
-**main.py:** 
+**peli.py:**
 
-* Valikko
-* Pelaajan tietojen kysyminen
-* Tulosten ja ohjeiden näyttäminen
+* Molempien pelilautojen näyttäminen.
+* Pelaajan vuoro eli vastustajan lautaan ampuminen.
+* Tietokonevastustajan vuoro eli pelaajan lautaan ampuminen.
+* Pelin kaikkien vaiheiden pyöritys.
 
 
 
-**tiedostot.py:** 
+**main.py:**
 
-* asetusten, ohjeiden ja tulosten lukeminen sekä tallennus
+* Valikko.
+* Pelaajan tietojen kysyminen.
+* Tulosten ja ohjeiden näyttäminen.
+* Pelaamisen aloittaminen.
+
+
+
+**tiedostot.py:**
+
+* Asetusten, ohjeiden ja tulosten lukeminen.
+* Tulosten tallennus.
 
 
 
@@ -85,23 +97,41 @@ Ohjelmiston rakenne koostuu neljästä eri moduulista sekä kolmesta tiedostosta
 
 
 
-**asetukset.json:** 
+**asetukset.json:**
 
-* Laudan koko sekä laivojen nimet, lukumäärät ja pituudet
-* Asetusarvojen muuttaminen
-
-
-
-**ohjeet.txt:** 
-
-* Pelin ohjeet tekstitiedostona
+* Laudan koko sekä laivojen nimet, lukumäärät ja pituudet.
+* Asetusarvojen muuttaminen.
 
 
 
-**tulokset.csv:** 
+**ohjeet.txt:**
 
-* Pelattujen pelien tulokset, joita pelaaja voi katsoa valikon kautta
-* Syntyy automaattisesti ensimmäisen pelin jälkeen
+* Pelin ohjeet tekstitiedostona.
+
+
+
+**tulokset.csv:**
+
+* Pelattujen pelien tulokset, joita pelaaja voi katsoa valikon kautta.
+* Syntyy automaattisesti ensimmäisen pelin jälkeen.
+
+
+
+
+
+### **Työjako:**
+
+
+
+**Yhteiset:** Suunnitelma, loppuraportti ja ohjelman lopullinen testaus.
+
+
+
+**Mikael:** Lauta ja peli -moduulit.
+
+
+
+**Henrik:** Asetus-, ohje- ja tulostiedostot sekä main -moduuli.
 
 
 
@@ -111,21 +141,13 @@ Ohjelmiston rakenne koostuu neljästä eri moduulista sekä kolmesta tiedostosta
 
 
 
-1\. Suunnitelma
+1\. Suunnitelman tekeminen
 
-2\. Asetus- ja ohjetiedostot
+2\. Asetus- ja ohjetiedostot, tiedostojen käsittely sekä muusta koodista riippumattoman koodin kirjoitus
 
-3\. Muusta koodista riippumattoman koodin kirjoitus
+3\. Pelin kulku ja valikko
 
-4\. Tiedostojen käsittely
+4\. Viimeistely ja testaaminen
 
-5\. Pelin kulku ja valikko
-
-6\. Viimeistely ja testaaminen
-
-7\. Loppuraportti ja palautus
-
-
-
-
+5\. Loppuraportti ja palautus
 
