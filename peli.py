@@ -14,13 +14,13 @@ class Peli:
 
 
     def pelilaudat(self, pelaajan_lauta, tietokonevastustajan_lauta):
-        tietokonevastustaja = tietokonevastustajan_lauta.nayta_lauta().split("\n")
+        tietokonevastustaja = tietokonevastustajan_lauta.nayta_lauta(False).split("\n")
         pelaaja = pelaajan_lauta.nayta_lauta().split("\n")
 
         otsikko = "Tietokonevastustajan lauta"
         leveys = len(tietokonevastustaja[0]) + 6
 
-        print()
+        print("\n" + "-" * 50)
         print(otsikko + " " * (leveys - len(otsikko)) + "Pelaajan lauta")
 
         for i in range(self.laudan_koko + 1):
@@ -37,32 +37,34 @@ class Peli:
 
             try:
                 x = ascii_uppercase.index(valinta[0].upper())
-                y = int(valinta[1]) - 1
-            except ValueError:
+                y = int(valinta[1:]) - 1
+                return x, y
+            except (ValueError, IndexError):
                 print("Kirjoita kordinaatit muotoon kirjain ja numero, esim. A1")
 
 
     def mita_tapahtui(self, aktiivinen_pelaaja: str, laivan_nimi: str, tapahtuma: str, ruutu: tuple):
-        mika_ruutu = f"{ruutu[0] + 1},{ruutu[1] + 1}"
+        mika_ruutu = f"{ascii_uppercase[ruutu[0]]}{ruutu[1] + 1}"
         if tapahtuma == "Ohi":
-            print(f"{aktiivinen_pelaaja} ampui ruutua {mika_ruutu}: Ohi! ")
+            print(f"{aktiivinen_pelaaja} ampui {mika_ruutu}: Ohi!")
         elif tapahtuma == "Osuma":
-            print(f"{aktiivinen_pelaaja} ampui ruutua {mika_ruutu}: Osuma laivaan!")
+            print(f"{aktiivinen_pelaaja} ampui {mika_ruutu}: OSUMA!")
         else:
-            print(f"{aktiivinen_pelaaja} ampui ruutua {mika_ruutu}: Osuma ja {laivan_nimi} on upotettu!")
+            print(f"{aktiivinen_pelaaja} ampui {mika_ruutu}: OSUMA, {laivan_nimi} upposi!")
 
 
     def pelaajan_vuoro(self, nimi: str, tietokonevastustajan_lauta: Lauta):
         ammuttu = False
 
         while not ammuttu:
-            valittu_ruutu = self.valitse_ruutu()
+            x, y = self.valitse_ruutu()
             try:
-                tapahtuma, laivan_nimi = tietokonevastustajan_lauta.ampuminen((valittu_ruutu[0], valittu_ruutu[1]))
+                tapahtuma, laivan_nimi = tietokonevastustajan_lauta.ampuminen(x, y)
+                ammuttu = True
             except ValueError:
                 print("Virheellinen valinta. Valitse uusi ruutu.")
 
-        self.mita_tapahtui(nimi, laivan_nimi, tapahtuma, valittu_ruutu)
+        self.mita_tapahtui(nimi, laivan_nimi, tapahtuma, (x, y))
             
 
 
@@ -76,7 +78,8 @@ class Peli:
     def tietokonevastustajan_vuoro(self, pelaajan_lauta: Lauta):
         ruutu_valinta = random.choice(self.valitsemattomat_ruudut)
         self.valitsemattomat_ruudut.remove(ruutu_valinta)
-        tapahtuma, laivan_nimi = pelaajan_lauta.ampuminen((ruutu_valinta[0], ruutu_valinta[1]))
+        x, y = ruutu_valinta
+        tapahtuma, laivan_nimi = pelaajan_lauta.ampuminen(x, y)
         self.mita_tapahtui("Tietokonevastustaja", laivan_nimi, tapahtuma, ruutu_valinta)
 
 
@@ -86,12 +89,9 @@ class Peli:
         return pelaaja_sijoitus and tietokonevastustajan_sijoitus
 
 
-    def pelin_lopetus(self, pelaajan_nimi: str, pelin_voittaja: str, aloitus, pelatut_vuorot: int):
-        pelin_kesto = (datetime.datetime.now() - aloitus).seconds
-
+    def pelin_lopetus(self, pelaajan_nimi: str, pelin_voittaja: str, aloitus, pelatut_vuorot: int):        
         print(f"Pelin on voittanut: {pelin_voittaja}!")
-
-        tallenna_tulos(aloitus.strftime("%d.%m.%Y %H:%M")), pelaajan_nimi, pelin_voittaja, pelatut_vuorot
+        tallenna_tulos(pelaajan_nimi, pelin_voittaja, pelatut_vuorot)
 
     def pelin_pelaaminen(self, pelaajan_nimi: str):
         pelaajan_lauta = Lauta(self.laudan_koko)

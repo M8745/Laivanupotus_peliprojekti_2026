@@ -18,7 +18,7 @@ class Lauta:
             self.ruudut.append(rivi)
 
 
-    def nayta_lauta(self):
+    def nayta_lauta(self, nayta_laivat=True):
         lauta = "   "
 
         for x in range(self.koko):
@@ -30,11 +30,13 @@ class Lauta:
             for ruutu in self.ruudut[y]:
                 if ruutu in ["~", "O", "X"]:
                     merkki = ruutu
-                else:
+                elif nayta_laivat:
                     merkki = "#"
+                else:
+                    merkki = "~"
                 lauta += merkki + "  "
             lauta += "\n"
-            
+
         return lauta
 
     def onko_ruutu_vapaa(self, x: int, y: int):
