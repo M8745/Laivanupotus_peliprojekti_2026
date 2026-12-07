@@ -60,7 +60,7 @@ Ohjelmiston rakenne koostuu neljästä eri moduulista sekä kolmesta tiedostosta
 
 **lauta.py:**
 
-* Luokka "lauta"
+* Luokka "Lauta"
 * Pelilaudan muodostaminen ja piirtäminen
 * Laivojen sijoittaminen pelilaudalle satunnaisesti
 * Ampuminen
@@ -69,8 +69,9 @@ Ohjelmiston rakenne koostuu neljästä eri moduulista sekä kolmesta tiedostosta
 
 **peli.py:**
 
+* Luokka "Peli"
 * Molempien pelilautojen näyttäminen
-* Pelaajan vuoro eli vastustajan lautaan ampuminen
+* Pelaajan vuoro eli tietokonevastustajan lautaan ampuminen
 * Tietokonevastustajan vuoro eli pelaajan lautaan ampuminen
 * Pelin kaikkien vaiheiden pyöritys
 
@@ -78,10 +79,11 @@ Ohjelmiston rakenne koostuu neljästä eri moduulista sekä kolmesta tiedostosta
 
 **main.py:**
 
-* Valikko.
+* Valikko
 * Pelaajan tietojen kysyminen
 * Tulosten ja ohjeiden näyttäminen
 * Pelaamisen aloittaminen
+* Ohjelman lopettaminen
 
 
 
@@ -111,7 +113,7 @@ Ohjelmiston rakenne koostuu neljästä eri moduulista sekä kolmesta tiedostosta
 
 **tulokset.csv:**
 
-* Pelattujen pelien tulokset, joita pelaaja voi katsoa valikon kautta
+* Pelattujen pelien tulokset
 * Syntyy automaattisesti ensimmäisen pelin jälkeen
 
 
