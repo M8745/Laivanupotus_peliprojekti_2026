@@ -17,7 +17,7 @@ LAIVAT
 
 AMPUMINEN
 Anna ruutu kirjaimen ja numeron yhdistelmänä, esimerkiksi B5.
-Kirjain on rivi ja numero on sarake.
+Kirjain on sarake ja numero on rivi.
 
 MERKIT
   ~  tuntematon ruutu

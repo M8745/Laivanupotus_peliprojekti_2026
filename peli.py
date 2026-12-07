@@ -16,23 +16,28 @@ class Peli:
     def pelilaudat(self, pelaajan_lauta, tietokonevastustajan_lauta):
         tietokonevastustaja = tietokonevastustajan_lauta.nayta_lauta(False).split("\n")
         pelaaja = pelaajan_lauta.nayta_lauta().split("\n")
+    
+        vasen_otsikko = "Tietokonevastustajan lauta"
+        oikea_otsikko = "Pelaajan lauta"
 
-        otsikko = "Tietokonevastustajan lauta"
-        leveys = len(tietokonevastustaja[0]) + 6
+        vasen_leveys = len(tietokonevastustaja[0])
+        oikea_leveys = len(pelaaja[0])
 
-        print("\n" + "-" * 50)
-        print(otsikko + " " * (leveys - len(otsikko)) + "Pelaajan lauta")
+        vasen_otsikko = " " * ((vasen_leveys - len(vasen_otsikko)) // 2) + vasen_otsikko
+        oikea_otsikko = " " * ((oikea_leveys - len(oikea_otsikko)) // 2) + oikea_otsikko
+
+        print("\n" + "-" * (vasen_leveys + 6 + oikea_leveys))
+        print(vasen_otsikko + " " * (vasen_leveys + 6 - len(vasen_otsikko)) + oikea_otsikko)
+        print()
 
         for i in range(self.laudan_koko + 1):
-            vasen_puoli = tietokonevastustaja[i]
-            oikea_puoli = pelaaja[i]
-            valit = " " * (leveys - len(vasen_puoli))
-            print(vasen_puoli + valit + oikea_puoli)
+            valit = " " * (vasen_leveys + 6 - len(tietokonevastustaja[i]))
+            print(tietokonevastustaja[i] + valit + pelaaja[i])
 
 
     def valitse_ruutu(self):
         while True:
-            valinta = input("Kirjoita ruudun kordinaatit (esim. A1): ")
+            valinta = input("Kirjoita ruudun koordinaatit (esim. A1): ")
             valinta = valinta.replace(" ", "")
 
             try:
@@ -40,7 +45,7 @@ class Peli:
                 y = int(valinta[1:]) - 1
                 return x, y
             except (ValueError, IndexError):
-                print("Kirjoita kordinaatit muotoon kirjain ja numero, esim. A1")
+                print("Kirjoita koordinaatit muotoon kirjain ja numero, esim. A1")
 
 
     def mita_tapahtui(self, aktiivinen_pelaaja: str, laivan_nimi: str, tapahtuma: str, ruutu: tuple):
@@ -119,4 +124,5 @@ class Peli:
                 if pelaajan_lauta.onko_laivat_upotettu():
                     pelin_voittaja = "Tietokonevastustaja"
 
+        self.pelilaudat(pelaajan_lauta, tietokonevastustaja_lauta)
         self.pelin_lopetus(pelaajan_nimi, pelin_voittaja, aloitus, pelatut_vuorot)

@@ -1,4 +1,4 @@
-from tiedostot import lataa_ohjeet, lataa_tulokset
+from tiedostot import lataa_ohjeet, lataa_tulokset, lataa_asetukset
 from peli import Peli
 
 def nayta_tulokset():
@@ -11,6 +11,9 @@ def nayta_tulokset():
 
 
 def main():
+    if lataa_asetukset() is None:
+        return
+    
     peli = Peli()
 
     while True:
