@@ -58,11 +58,3 @@ def lataa_tulokset():
     except FileNotFoundError:
         return []
 
-
-if __name__ == "__main__":
-    print(lataa_ohjeet())
-    asetukset = lataa_asetukset()
-    if asetukset:
-        print(asetukset["laudan_koko"])
-        print(lataa_laivat(asetukset))
-    print(lataa_tulokset())
