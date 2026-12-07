@@ -32,15 +32,15 @@ Voittaja on tietysti se, joka upottaa ensin toisen kaikki laivat.
 
 
 
-* Pelaaja voi lukea pelin ohjeet.
-* Asetustiedostosta voi säätää pelilaudan kokoa sekä eri laivojen nimiä, määriä ja pituuksia.
-* Ohjelma kysyy pelaajan nimen.
-* Ohjelma piirtää pelilaudan grafiikat komentoriville.
-* Ohjelma asettelee pelaajan ja tietokonevastustajan laivat satunnaisesti laudalle.
-* Pelaaja valitsee koordinaatit syöttämällä mihin tietokonevastustajan ruutuun haluaa ampua.
-* Tietokonevastustaja ampuu satunnaista ruutua pelaajan laudalla.
-* Peli päättyy, kun pelaajan tai tietokoneen kaikki laivat ovat tuhoutuneet.
-* Ohjelma tallentaa pelin tulokset ja pelaaja voi tarkastella niitä.
+* Pelaaja voi lukea pelin ohjeet
+* Asetustiedostosta voi säätää pelilaudan kokoa sekä eri laivojen nimiä, määriä ja pituuksia
+* Ohjelma kysyy pelaajan nimen
+* Ohjelma piirtää pelilaudan grafiikat komentoriville
+* Ohjelma asettelee pelaajan ja tietokonevastustajan laivat satunnaisesti laudalle
+* Pelaaja valitsee koordinaatit syöttämällä mihin tietokonevastustajan ruutuun haluaa ampua
+* Tietokonevastustaja ampuu satunnaista ruutua pelaajan laudalla
+* Peli päättyy, kun pelaajan tai tietokoneen kaikki laivat ovat tuhoutuneet
+* Ohjelma tallentaa pelin tulokset ja pelaaja voi tarkastella niitä
 
 
 
@@ -60,36 +60,35 @@ Ohjelmiston rakenne koostuu neljästä eri moduulista sekä kolmesta tiedostosta
 
 **lauta.py:**
 
-* Luokka "lauta".
-* Pelilaudan muodostaminen ja piirtäminen.
-* Laivojen sijoittaminen pelilaudalle satunnaisesti.
-* Ampuminen.
-* 
+* Luokka "lauta"
+* Pelilaudan muodostaminen ja piirtäminen
+* Laivojen sijoittaminen pelilaudalle satunnaisesti
+* Ampuminen
 
 
 
 **peli.py:**
 
-* Molempien pelilautojen näyttäminen.
-* Pelaajan vuoro eli vastustajan lautaan ampuminen.
-* Tietokonevastustajan vuoro eli pelaajan lautaan ampuminen.
-* Pelin kaikkien vaiheiden pyöritys.
+* Molempien pelilautojen näyttäminen
+* Pelaajan vuoro eli vastustajan lautaan ampuminen
+* Tietokonevastustajan vuoro eli pelaajan lautaan ampuminen
+* Pelin kaikkien vaiheiden pyöritys
 
 
 
 **main.py:**
 
 * Valikko.
-* Pelaajan tietojen kysyminen.
-* Tulosten ja ohjeiden näyttäminen.
-* Pelaamisen aloittaminen.
+* Pelaajan tietojen kysyminen
+* Tulosten ja ohjeiden näyttäminen
+* Pelaamisen aloittaminen
 
 
 
 **tiedostot.py:**
 
-* Asetusten, ohjeiden ja tulosten lukeminen.
-* Tulosten tallennus.
+* Asetusten, ohjeiden ja tulosten lukeminen
+* Tulosten tallennus
 
 
 
@@ -99,21 +98,21 @@ Ohjelmiston rakenne koostuu neljästä eri moduulista sekä kolmesta tiedostosta
 
 **asetukset.json:**
 
-* Laudan koko sekä laivojen nimet, lukumäärät ja pituudet.
-* Asetusarvojen muuttaminen.
+* Laudan koko sekä laivojen nimet, lukumäärät ja pituudet
+* Asetusarvojen muuttaminen
 
 
 
 **ohjeet.txt:**
 
-* Pelin ohjeet tekstitiedostona.
+* Pelin ohjeet tekstitiedostona
 
 
 
 **tulokset.csv:**
 
-* Pelattujen pelien tulokset, joita pelaaja voi katsoa valikon kautta.
-* Syntyy automaattisesti ensimmäisen pelin jälkeen.
+* Pelattujen pelien tulokset, joita pelaaja voi katsoa valikon kautta
+* Syntyy automaattisesti ensimmäisen pelin jälkeen
 
 
 
@@ -123,15 +122,15 @@ Ohjelmiston rakenne koostuu neljästä eri moduulista sekä kolmesta tiedostosta
 
 
 
-**Yhteiset:** Suunnitelma, loppuraportti ja ohjelman lopullinen testaus.
+**Yhteiset:** Suunnitelma, loppuraportti ja ohjelman lopullinen testaus
 
 
 
-**Mikael:** Lauta ja peli -moduulit.
+**Mikael:** Lauta ja peli -moduulit
 
 
 
-**Henrik:** Asetus-, ohje- ja tulostiedostot sekä main -moduuli.
+**Henrik:** Asetus-, ohje- ja tulostiedostot sekä main -moduuli
 
 
 
