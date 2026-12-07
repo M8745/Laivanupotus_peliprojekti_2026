@@ -72,7 +72,7 @@ Yhteyttä pidettiin projektin aikana Discordissa viestein ja tarvittaessa myös 
 
 
 
-Alussa työn alla olivat suunnitelman mukaisesti eri ohjelman tarvitsemat tiedostot ja muusta koodista riippumattoman koodin kirjoittaminen, kuten lauta ja tiedostot-moduulit. Lauta -moduulin sisältää logiikan pelin lautojen ja laivojen osalta. Tiedostot-moduulin taas lukee ja käsittelee ohjelman tiedostoja.
+Alussa työn alla olivat suunnitelman mukaisesti eri ohjelman tarvitsemat tiedostot ja muusta koodista riippumattoman koodin kirjoittaminen, kuten lauta- ja tiedostot-moduulit. Lauta-moduuli sisältää logiikan pelin lautojen ja laivojen osalta. Tiedostot-moduuli taas lukee ja käsittelee ohjelman tiedostoja.
 
 
 
@@ -94,9 +94,9 @@ Ohjelman vaatiman koodin kirjoittaminen sujui pääosin hyvin, ja projektia tehd
 
 
 
-Python-peliprojekti onnistui mielestämme hyvin. Projektin laajuus ja vaatimustaso sopivat ensimmäiseksi ohjelmoinnin ryhmätyöksi, ja ryhmätyöskentely sujui hyvin: molemmat suorittivat omat osuutensa suunnitelman mukaisesti.
+Python-peliprojekti onnistui mielestämme hyvin. Projektin laajuus ja vaatimustaso sopivat ensimmäiseksi ohjelmoinnin ryhmätyöksi. Ryhmätyöskentely sujui hyvin ja molemmat suorittivat omat osuutensa suunnitelman mukaisesti.
 
 
 
-Opimme suunnittelemaan ja rakentamaan laajempaa ohjelmistokokonaisuutta ryhmässä sekä jakamaan ohjelman moduuleihin ja hyödyntämään erilaisia tiedostotyyppejä. Jatkossa suunnittelisimme moduulien rajapinnat tarkemmin alussa ja testaisimme useammin. Peliä voisi myös kehittää esimerkiksi lisäämällä tietokonevastustajan tai tulostaulukon.
+Opimme suunnittelemaan ja rakentamaan laajempia ohjelmistokokonaisuuksia ryhmässä sekä jakamaan ohjelman moduuleihin ja hyödyntämään erilaisia tiedostotyyppejä. Jatkossa saattaisimme suunnittelisille moduulien sisällöt alussa tarkemmin ja testaisimme myös kaikkia toimintoja useammin. Peliä voisi myös kehittää esimerkiksi tekemällä tietokonevastustajasta älykkäämmän, mahdollistamalla kaksin pelin ja tekemällä paremman tulostaulukon.
 
